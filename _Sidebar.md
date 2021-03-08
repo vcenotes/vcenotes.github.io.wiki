@@ -1,3 +1,3 @@
 # sidebar
 * [Home](home)
-   * [another page](another%20page)
+   * [another page](another-page)
